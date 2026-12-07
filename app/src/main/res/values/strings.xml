@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">IrisGene ML</string>
+    <string name="cd_ml_hero">Human iris pigmentation and DNA genetics machine learning illustration</string>
+    <string name="cd_iris_preview">Live simulated human iris preview showing predicted eye color</string>
+    <string name="cd_nav_predict">Predict tab</string>
+    <string name="cd_nav_train">Train and evaluate tab</string>
+    <string name="cd_nav_data">Dataset explorer tab</string>
+    <string name="cd_nav_blueprint">Project blueprint tab</string>
+</resources>

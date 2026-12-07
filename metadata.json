@@ -1,0 +1,6 @@
+{
+  "name": "IrisGene ML",
+  "description": "On-device Machine Learning lab predicting human eye color and iris melanin index from key pigmentation genes (HERC2, OCA2, SLC24A4, SLC45A2, TYR).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
